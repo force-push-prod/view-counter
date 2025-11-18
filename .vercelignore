@@ -1,0 +1,10 @@
+node_modules
+.git
+dist
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.local
+test
+.tsdx.cache
